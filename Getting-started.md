@@ -112,6 +112,7 @@ In the case of the streaming response, the rows may only be iterated over once.
     <tr><td>bytea</td>              <td>UInt8Array</td>                                 <td>UInt8Array</td>             <td></td></tr>
     <tr><td>timestamp</td>          <td>Date</td>                                       <td>Date</td>                   <td></td></tr>
     <tr><td>timestamptz</td>        <td>Date</td>                                       <td>Date</td>                   <td></td></tr>
+    <tr><td>date</td>               <td>string (<code>yyyy-MM-dd</code>)</td>           <td>string (<code>yyyy-MM-dd</code>)</td>                   <td></td></tr>
     <tr><td>json</td>               <td>object, array, string, number, boolean</td>     <td>object, array, string, number, boolean</td>           <td>'null'::json is not representable</td></tr>
     <tr><td>jsonb</td>              <td>object, array, string, number, boolean</td>     <td>object, array, string, number, boolean</td>           <td>'null'::json is not representable</td></tr>
     <tr><td>oid</td>                <td>number</td>                                     <td>number</td>                 <td></td></tr>
