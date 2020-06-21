@@ -43,7 +43,7 @@ for await (const row of result.rows) {
 }
 ```
 
-`result` is an instance of [`BufferedQueryResult`][BRQ].
+`result` is an instance of [`BufferedQueryResult`][BQR].
 
 ### Streaming queries
 
